@@ -8,6 +8,8 @@ The Wht Knight Software website: plain HTML and CSS, no build step. Served by Gi
 - `index.html`: home page (Workshop list, Support, Privacy).
 - `timecalc/index.html`: the Time Calc page (also its store Support URL).
 - `privacy/index.html`: the privacy policy for every app, game, mod and the site.
+- `tlc-helper/index.html`: TLC Helper, the word finder (its own TLC colors, word list inside the page). Unlisted for now:
+  not linked from any page, and marked `noindex`.
 - `404.html`: page-not-found.
 - `css/site.css`: all styles. Colors are tokens at the top, once for light and once for dark.
 - `js/site.js`: the light/dark switch and the "Show email address" link.
